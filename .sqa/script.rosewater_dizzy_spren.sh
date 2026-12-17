@@ -4,6 +4,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 (
-cd github.com/EOSC-synergy/sqaaas-reporting-plugins &&
-    licensee detect . --confidence 60 --json 
+cd github.com/PalomoIFCA/sqaaas-reporting-plugins &&
+    git rev-parse --is-inside-work-tree 
 )

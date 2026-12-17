@@ -4,6 +4,6 @@
 # SPDX-License-Identifier: GPL-3.0-only
 
 (
-cd github.com/EOSC-synergy/sqaaas-reporting-plugins &&
-    flake8 .
+cd github.com/PalomoIFCA/sqaaas-reporting-plugins &&
+    find_doc_files.py --file_type all
 )
