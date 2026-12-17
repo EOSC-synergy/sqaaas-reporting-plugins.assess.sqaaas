@@ -15,60 +15,60 @@ sqa_criteria:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins git:
         commands:
-        - /usr/bin/env sh .sqa/script.prussian_savvy_camel.sh
-        container: qc.acc_ivory_shy_tiger
+        - /usr/bin/env sh .sqa/script.watermelon_jubilant_boa.sh
+        container: qc.acc_lime_dramatic_walrus
   QC.Doc:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins find_doc_files.py:
         commands:
-        - /usr/bin/env sh .sqa/script.cobalt_playful_dhole.sh
-        container: qc.doc_tangerine_persistent_kirin
+        - /usr/bin/env sh .sqa/script.gunmetal_funny_bullfrog.sh
+        container: qc.doc_sage_nurturing_sphinx
       github.com/PalomoIFCA/sqaaas-reporting-plugins git:
         commands:
-        - /usr/bin/env sh .sqa/script.cosmos_brave_quoll.sh
-        container: qc.doc_teal_curious_sphinx
+        - /usr/bin/env sh .sqa/script.fuchsia_playful_chipmunk.sh
+        container: qc.doc_denim_reserved_cheetah
       github.com/PalomoIFCA/sqaaas-reporting-plugins markdownlint:
         commands:
-        - /usr/bin/env sh .sqa/script.orange_daring_hippopotamus.sh
-        container: qc.doc_plum_decisive_kookaburra
+        - /usr/bin/env sh .sqa/script.champagne_forgiving_angelfish.sh
+        container: qc.doc_orchid_devoted_meerkat
   QC.Lic:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins licensee:
         commands:
-        - /usr/bin/env sh .sqa/script.cosmos_impulsive_boa.sh
-        container: qc.lic_indigo_reckless_orangutan
+        - /usr/bin/env sh .sqa/script.cinnabar_sincere_tortoise.sh
+        container: qc.lic_yellow_reckless_owl
   QC.Met:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins cff-converter-python:
         commands:
-        - /usr/bin/env sh .sqa/script.lime_courageous_gibbon.sh
-        container: qc.met_cinnabar_loyal_gorilla
+        - /usr/bin/env sh .sqa/script.espresso_realistic_unicorn.sh
+        container: qc.met_ultramarine_tactful_lionfish
   QC.Sec:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins bandit:
         commands:
-        - /usr/bin/env sh .sqa/script.porcelain_wise_dormouse.sh
-        container: qc.sec_papaya_zealous_kraken
+        - /usr/bin/env sh .sqa/script.ivory_romantic_hummingbird.sh
+        container: qc.sec_denim_happy_armadillo
   QC.Sty:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins flake8:
         commands:
-        - /usr/bin/env sh .sqa/script.burgundy_grumpy_boa.sh
-        container: qc.sty_butterscotch_peppy_owl
+        - /usr/bin/env sh .sqa/script.porcelain_organized_armadillo.sh
+        container: qc.sty_storm_cautious_kiwi
       github.com/PalomoIFCA/sqaaas-reporting-plugins jsonlint:
         commands:
-        - /usr/bin/env sh .sqa/script.scarlet_gentle_clownfish.sh
-        container: qc.sty_lemon_amiable_alpaca
+        - /usr/bin/env sh .sqa/script.cream_shy_mongoose.sh
+        container: qc.sty_fuchsia_mysterious_dormouse
   QC.Uni:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins pytest:
         commands:
-        - /usr/bin/env sh .sqa/script.arctic_alert_sloth.sh
-        container: qc.uni_azure_impulsive_heron
+        - /usr/bin/env sh .sqa/script.coral_peppy_rattlesnake.sh
+        container: qc.uni_isabelline_mindful_pangolin
   QC.Ver:
     repos:
       github.com/PalomoIFCA/sqaaas-reporting-plugins get_git_tags.py:
         commands:
-        - /usr/bin/env sh .sqa/script.grege_nervous_moose.sh
-        container: qc.ver_mauve_focused_kookaburra
+        - /usr/bin/env sh .sqa/script.horizon_empathetic_eagle.sh
+        container: qc.ver_tundra_stubborn_iguana
 timeout: 5400
